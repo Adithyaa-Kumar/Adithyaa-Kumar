@@ -180,11 +180,11 @@ AI-Powered Knowledge Extraction System
 <img src="https://skillicons.dev/icons?i=github" />
 </a>
 
-<a href="https://linkedin.com/in/YOUR_LINKEDIN">
+<a href="https://www.linkedin.com/in/adithyaa-k-a496b03ba/">
 <img src="https://skillicons.dev/icons?i=linkedin" />
 </a>
 
-<a href="mailto:YOUR_EMAIL">
+<a href="mailto:adithyaakumarrr@gmail.com">
 <img src="https://skillicons.dev/icons?i=gmail" />
 </a>
 
