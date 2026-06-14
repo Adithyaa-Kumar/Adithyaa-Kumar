@@ -36,39 +36,111 @@ Current Focus:
 
 ---
 
-## ⚡ Tech Stack
+# ⚙️ Tech Arsenal
 
-### Languages
+## 🧠 Artificial Intelligence & Machine Learning
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=python,cpp,c,js,sql" />
+<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow" />
 </p>
 
-### AI / Machine Learning
+```text
+LLMs • Agentic AI • RAG Systems
+Prompt Engineering • NLP
+Deep Learning • Machine Learning
+Transformer Architectures
+Model Evaluation • Fine-Tuning
+Vector Search • Embeddings
+```
+
+---
+
+## 🔐 Cybersecurity
+
+```text
+Network Traffic Analysis
+Intrusion Detection Systems
+Threat Intelligence
+Flow Classification
+TLS & QUIC Analysis
+Behavioral Traffic Modeling
+Security Automation
+Cryptography
+```
+
+---
+
+## ⚡ Backend Engineering
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow" />
+<img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs" />
 </p>
 
+```text
+REST APIs
+Microservices
+Authentication
+Async Processing
+System Design
+Distributed Architectures
+```
+
+---
+
+## 🗄 Databases & Data
+
 <p align="center">
-
-🧠 LLMs • RAG • NLP • Prompt Engineering • Multi-Agent AI • Model Evaluation
-
+<img src="https://skillicons.dev/icons?i=mysql,sqlite,mongodb" />
 </p>
 
-### Backend & Databases
+```text
+SQL
+Database Design
+Data Pipelines
+Feature Engineering
+ETL Workflows
+```
+
+---
+
+## 💻 Programming Languages
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs,mysql,sqlite" />
-</p>
-
-### Tools
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,arduino" />
+<img src="https://skillicons.dev/icons?i=python,cpp,c,js" />
 </p>
 
 ---
+
+## ☁️ Cloud & DevOps
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=linux,git,github,docker" />
+</p>
+
+```text
+Linux
+Git Workflows
+CI/CD Basics
+Containerization
+Deployment Pipelines
+```
+
+---
+
+## 🛠 Developer Toolkit
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=vscode,jupyter,arduino" />
+</p>
+
+```text
+VS Code
+Jupyter Notebook
+Arduino IDE
+Postman
+Wireshark
+TShark
+```
 
 # 🛡 Featured Projects
 
