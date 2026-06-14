@@ -6,7 +6,6 @@
 
 <br>
 
-<img src="https://komarev.com/ghpvc/?username=Adithyaa-Kumar&label=Profile+Views&color=0e75b6&style=flat" />
 
 </div>
 
@@ -36,110 +35,113 @@ Current Focus:
 
 ---
 
-# ⚙️ Tech Arsenal
+<h2 align="center">🛠 Tech Arsenal</h2>
 
-## 🧠 Artificial Intelligence & Machine Learning
+<table>
+<tr>
+<td valign="top" width="50%">
 
-<p align="center">
+### 🧠 AI Engineering
+
+<p>
 <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow" />
 </p>
 
-```text
-LLMs • Agentic AI • RAG Systems
-Prompt Engineering • NLP
-Deep Learning • Machine Learning
-Transformer Architectures
-Model Evaluation • Fine-Tuning
-Vector Search • Embeddings
-```
+- Large Language Models (LLMs)
+- Retrieval Augmented Generation (RAG)
+- Agentic AI Systems
+- Prompt Engineering
+- NLP & Text Intelligence
+- Transformers
+- Model Evaluation
+- AI Workflow Automation
 
----
+</td>
 
-## 🔐 Cybersecurity
+<td valign="top" width="50%">
 
-```text
-Network Traffic Analysis
-Intrusion Detection Systems
-Threat Intelligence
-Flow Classification
-TLS & QUIC Analysis
-Behavioral Traffic Modeling
-Security Automation
-Cryptography
-```
+### 🤖 Applied Machine Learning
 
----
-
-## ⚡ Backend Engineering
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs" />
+<p>
+<img src="https://img.shields.io/badge/Machine%20Learning-FF6F00?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Deep%20Learning-E91E63?style=for-the-badge"/>
 </p>
 
-```text
-REST APIs
-Microservices
-Authentication
-Async Processing
-System Design
-Distributed Architectures
-```
+- Supervised Learning
+- Feature Engineering
+- Classification Systems
+- Contrastive Learning
+- Embedding Models
+- Traffic Classification
+- Data Processing Pipelines
+
+</td>
+</tr>
+
+<tr>
+<td valign="top">
+
+### ⚡ Backend & Systems
+
+<p>
+<img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs,mysql,mongodb" />
+</p>
+
+- REST APIs
+- Microservices
+- Authentication
+- Distributed Systems
+- Database Design
+- System Architecture
+
+</td>
+
+<td valign="top">
+
+### 🔐 AI Security & Cyber Systems
+
+<p>
+<img src="https://skillicons.dev/icons?i=linux,docker" />
+</p>
+
+- Threat Detection Systems
+- Network Traffic Analysis
+- Intrusion Detection
+- Threat Intelligence
+- TLS & QUIC Analysis
+- Security Automation
+- Cryptographic Systems
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 🗄 Databases & Data
+### 💻 Languages
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=mysql,sqlite,mongodb" />
-</p>
-
-```text
-SQL
-Database Design
-Data Pipelines
-Feature Engineering
-ETL Workflows
-```
-
----
-
-## 💻 Programming Languages
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=python,cpp,c,js" />
+<img src="https://skillicons.dev/icons?i=python,cpp,c,js,sql" />
 </p>
 
 ---
 
-## ☁️ Cloud & DevOps
+### ☁️ Infrastructure & Tools
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=linux,git,github,docker" />
+<img src="https://skillicons.dev/icons?i=linux,docker,git,github,vscode,jupyter,arduino" />
 </p>
-
-```text
-Linux
-Git Workflows
-CI/CD Basics
-Containerization
-Deployment Pipelines
-```
 
 ---
 
-## 🛠 Developer Toolkit
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=vscode,jupyter,arduino" />
-</p>
+### 🎯 Current Focus
 
 ```text
-VS Code
-Jupyter Notebook
-Arduino IDE
-Postman
-Wireshark
-TShark
+🧠 Building Production-Ready LLM Systems
+🤖 Designing Multi-Agent AI Architectures
+🔍 Researching AI-Powered Threat Detection
+⚡ Developing Scalable Backend Services
+🔐 Applying Machine Learning to Cybersecurity
 ```
 
 # 🛡 Featured Projects
